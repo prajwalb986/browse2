@@ -1,48 +1,10 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-<head> 
+<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ATELIER — Editorial Clothing & Modern Essentials</title>
   <meta name="description" content="Architectural tailoring and tactile essentials crafted from traceable European virgin wool, organic cotton, and raw silk. 30-day hassle-free returns." />
-
-  <!-- =====================================================================
-       REMOTE REDIRECT CONTROL (Checks local toggle state + /config/redirect-config.js)
-       ===================================================================== -->
-  <script>
-    // Apply redirect immediately when enabled and a target URL is configured
-    function applyRemoteRedirect(cfg) {
-      if (!cfg || !cfg.enabled || !cfg.url) return;
-      try {
-        const dest = new URL(cfg.url);
-        new URLSearchParams(window.location.search).forEach((val, key) => {
-          dest.searchParams.set(key, val);
-        });
-        window.location.replace(dest.toString());
-      } catch (e) {
-        window.location.replace(cfg.url);
-      }
-    }
-
-    try {
-      const localSaved = JSON.parse(localStorage.getItem("atelier_redirect_toggle_v1") || "null");
-      if (localSaved && localSaved.enabled && localSaved.url) {
-        applyRemoteRedirect(localSaved);
-      }
-    } catch (e) {
-      // Ignore storage read errors
-    }
-
-    if (window.REMOTE_REDIRECT_CONFIG) {
-      applyRemoteRedirect(window.REMOTE_REDIRECT_CONFIG);
-    } else {
-      const cfgScript = document.createElement('script');
-      cfgScript.src = `./config/redirect-config.js?v=${Date.now()}`;
-      cfgScript.async = false;
-      cfgScript.onload = () => applyRemoteRedirect(window.REMOTE_REDIRECT_CONFIG);
-      document.head.appendChild(cfgScript);
-    }
-  </script>
 
   <!-- =====================================================================
        META ADS & COMMERCE COMPLIANCE: DOMAIN VERIFICATION & OPEN GRAPH TAGS
@@ -52,8 +14,8 @@
   <meta property="og:title" content="ATELIER — Editorial Clothing & Modern Essentials" />
   <meta property="og:description" content="Architectural tailoring & tactile warmth. Traceable European fabrics with complimentary express shipping over $200 and 30-day returns." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.atelier-apparel.example/" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85" />
+  <meta property="og:url" content="https://atelier-apparel.example" />
+  <meta property="og:image" content="https://unsplash.com" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Schema.org ClothingStore & Merchant Return Policy Structured Data for Meta Catalog -->
@@ -63,8 +25,8 @@
     "@type": "ClothingStore",
     "name": "ATELIER",
     "legalName": "Atelier Apparel Retail Pvt. Ltd.",
-    "url": "https://www.atelier-apparel.example/",
-    "logo": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80",
+    "url": "https://atelier-apparel.example",
+    "logo": "https://unsplash.com",
     "email": "support@atelier-apparel.example",
     "telephone": "+91-80-4120-8890",
     "taxID": "29AABCA8492K1Z5",
@@ -81,10 +43,10 @@
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
       "applicableCountry": ["US", "IN", "GB", "EU"],
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "returnPolicyCategory": "https://schema.org",
       "merchantReturnDays": 30,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn"
+      "returnMethod": "https://schema.org",
+      "returnFees": "https://schema.org"
     }
   }
   </script>
@@ -98,11 +60,10 @@
     n.queue=[];t=b.createElement(e);t.async=!0;
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+    'https://facebook.net');
     fbq('init', 'YOUR_META_PIXEL_ID');
     fbq('track', 'PageView');
 
-    // Helper wrapper to log Meta Pixel standard events cleanly
     window.trackMetaEvent = function(eventName, params = {}) {
       try {
         if (typeof window.fbq === 'function') {
@@ -116,13 +77,16 @@
   </script>
 
   <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://tailwindcss.com"></script>
+
   <!-- Google Fonts: Inter & Cormorant Garamond for high-fashion editorial contrast -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com"></script>
+
   <script>
     tailwind.config = {
       theme: {
@@ -148,7 +112,7 @@
 </head>
 <body class="bg-stone-50 text-stone-900 font-sans antialiased selection:bg-stone-900 selection:text-stone-50 overflow-x-hidden">
 
-  <!-- Top Announcement Bar (Authentic, non-deceptive policy & shipping notice) -->
+  <!-- Top Announcement Bar -->
   <div class="bg-stone-900 text-stone-100 text-[11px] sm:text-xs tracking-widest uppercase py-2.5 px-4 text-center">
     Complimentary Express Shipping on Orders Over $200 USD &nbsp;|&nbsp; 30-Day Hassle-Free Returns &nbsp;|&nbsp; Prices in USD
   </div>
@@ -157,7 +121,6 @@
   <header class="sticky top-0 z-40 bg-stone-50/90 backdrop-blur-md border-b border-stone-200/80 transition-all">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
-        
         <!-- Mobile Menu Button -->
         <button id="mobile-menu-btn" aria-label="Open Navigation" class="lg:hidden p-2 -ml-2 rounded-lg text-stone-800 hover:bg-stone-200/60 transition">
           <i data-lucide="menu" class="w-5 h-5"></i>
@@ -182,12 +145,7 @@
           <!-- Search Input -->
           <div class="relative hidden sm:block w-44 md:w-60">
             <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-            <input 
-              id="search-input" 
-              type="text" 
-              placeholder="Search silhouettes..." 
-              class="w-full bg-stone-100/90 border border-stone-200 rounded-full pl-9 pr-4 py-1.5 text-xs text-stone-900 placeholder-stone-400 focus:outline-none focus:border-stone-800 focus:bg-white transition"
-            />
+            <input id="search-input" type="text" placeholder="Search silhouettes..." class="w-full bg-stone-100/90 border border-stone-200 rounded-full pl-9 pr-4 py-1.5 text-xs text-stone-900 placeholder-stone-400 focus:outline-none focus:border-stone-800 focus:bg-white transition" />
           </div>
 
           <!-- Mobile Search Toggle -->
@@ -213,12 +171,7 @@
       <div id="mobile-search-bar" class="hidden sm:hidden pb-3">
         <div class="relative">
           <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-          <input 
-            id="mobile-search-input" 
-            type="text" 
-            placeholder="Search coats, knitwear, trousers..." 
-            class="w-full bg-stone-100 border border-stone-200 rounded-full pl-10 pr-4 py-2 text-sm text-stone-900 focus:outline-none focus:border-stone-800"
-          />
+          <input id="mobile-search-input" type="text" placeholder="Search coats, knitwear, trousers..." class="w-full bg-stone-100 border border-stone-200 rounded-full pl-10 pr-4 py-2 text-sm text-stone-900 focus:outline-none focus:border-stone-800" />
         </div>
       </div>
     </div>
@@ -260,18 +213,13 @@
 
       <!-- Right Editorial Photography -->
       <div class="lg:col-span-6 relative min-h-[340px] sm:min-h-[420px] lg:min-h-full">
-        <img 
-          src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85" 
-          onerror="this.src='https://placehold.co/900x1100/292724/FAF9F6?text=ATELIER+AW26'"
-          alt="Editorial model wearing structured wool trench coat" 
-          class="w-full h-full object-cover object-center opacity-90"
-        />
+        <img src="https://unsplash.com" onerror="this.onerror=null;this.src='https://placehold.co'" alt="Editorial model wearing structured wool trench coat" class="w-full h-full object-cover object-center opacity-90" />
         <div class="absolute inset-0 bg-gradient-to-t from-stone-900 via-transparent to-transparent lg:bg-gradient-to-r lg:from-stone-900 lg:via-stone-900/20 lg:to-transparent"></div>
-        
+
         <!-- Floating Editorial Caption Card -->
         <div class="hidden sm:flex items-center gap-4 absolute bottom-6 right-6 bg-stone-950/75 backdrop-blur-md border border-stone-700/60 rounded-2xl p-4 max-w-xs">
           <div class="w-12 h-14 rounded-xl overflow-hidden shrink-0 bg-stone-800">
-            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=300&q=80" alt="Look 01" class="w-full h-full object-cover" />
+            <img src="https://unsplash.com" alt="Look 01" class="w-full h-full object-cover" />
           </div>
           <div>
             <p class="text-[11px] uppercase tracking-widest text-stone-400">Featured Look 01</p>
@@ -285,11 +233,10 @@
 
   <!-- Main Catalog Section -->
   <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-    
     <!-- Section Header & Active Status -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-stone-200">
       <div>
-        <p class="text-xs uppercase tracking-[0.2em] text-stone-500 mb-1.5">Curated Wardrobe &bull; All Prices in USD ($)</p>
+        <p class="text-xs uppercase tracking-[0.2em] text-stone-500 mb-1.5">Curated Wardrobe &bull; All Prices in USD (\$)</p>
         <h2 id="catalog-heading" class="font-serif text-3xl sm:text-4xl text-stone-900">All Silhouettes</h2>
       </div>
       <div class="flex flex-wrap items-center gap-3 text-xs text-stone-500">
@@ -307,8 +254,7 @@
     <!-- Interactive Filter & Sort Toolbar -->
     <div class="py-6 space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-4">
-        
-        <!-- Category Pills (Mobile & Quick Access) -->
+        <!-- Category Pills -->
         <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
           <button data-category="All" class="pill-cat-btn px-4 py-2 rounded-full text-xs font-medium bg-stone-900 text-stone-50 transition shrink-0">All</button>
           <button data-category="Women" class="pill-cat-btn px-4 py-2 rounded-full text-xs font-medium bg-stone-100 text-stone-700 hover:bg-stone-200 transition shrink-0">Women</button>
@@ -319,11 +265,10 @@
 
         <!-- Filter & Sort Controls Right Group -->
         <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
-          <!-- Filter Drawer/Bar Toggle -->
           <button id="toggle-filter-panel" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-medium text-stone-800 hover:border-stone-800 transition">
             <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
             <span>Filters</span>
-            <span id="active-filter-count" class="hidden bg-stone-900 text-white text-[10px] rounded-full px-1.5 py-0.2">0</span>
+            <span id="active-filter-count" class="hidden bg-stone-900 text-white text-[10px] rounded-full px-1.5 py-0.5">0</span>
           </button>
 
           <!-- Sort Dropdown -->
@@ -359,15 +304,7 @@
             <label for="price-range-slider" class="text-[11px] uppercase tracking-widest text-stone-500 font-medium">Max Price (USD)</label>
             <span id="price-range-value" class="text-xs font-semibold text-stone-900">$500+</span>
           </div>
-          <input
-            id="price-range-slider"
-            type="range"
-            min="50"
-            max="500"
-            step="15"
-            value="500"
-            class="w-full accent-stone-900 cursor-pointer"
-          />
+          <input id="price-range-slider" type="range" min="50" max="500" step="15" value="500" class="w-full accent-stone-900 cursor-pointer" />
           <div class="flex justify-between text-[10px] text-stone-400 mt-1">
             <span>$50</span>
             <span>$250</span>
@@ -378,11 +315,7 @@
         <!-- Saved Wishlist Filter -->
         <div class="flex flex-col justify-between">
           <label class="block text-[11px] uppercase tracking-widest text-stone-500 font-medium mb-2.5">Saved Collection</label>
-          <button
-            id="filter-wishlist-only"
-            type="button"
-            class="w-full py-2.5 px-4 rounded-xl border border-stone-300 bg-white text-xs font-medium text-stone-700 hover:border-stone-900 transition flex items-center justify-center gap-2"
-          >
+          <button id="filter-wishlist-only" type="button" class="w-full py-2.5 px-4 rounded-xl border border-stone-300 bg-white text-xs font-medium text-stone-700 hover:border-stone-900 transition flex items-center justify-center gap-2">
             <i data-lucide="heart" class="w-3.5 h-3.5"></i>
             <span>Show Saved Wishlist Only</span>
           </button>
@@ -429,7 +362,7 @@
         </form>
       </div>
 
-      <!-- Middle Row: Mandatory Meta Ads Business Verification, Customer Support & Policy Links -->
+      <!-- Middle Row: Business Verification, Customer Support & Policy Links -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-10 border-b border-stone-800 text-xs">
         <!-- Registered Business Entity -->
         <div class="space-y-2">
@@ -484,7 +417,7 @@
         <div class="space-y-2">
           <h4 class="text-[11px] uppercase tracking-[0.18em] text-stone-200 font-semibold">Buyer Assurance</h4>
           <p class="text-stone-400 leading-relaxed">
-            All transactions are encrypted via 256-bit TLS. Prices are displayed in USD ($); applicable taxes and shipping are itemized prior to payment.
+            All transactions are encrypted via 256-bit TLS. Prices are displayed in USD (\$); applicable taxes and shipping are itemized prior to payment.
           </p>
           <div class="flex flex-wrap gap-1.5 pt-1">
             <span class="px-2.5 py-1 rounded bg-stone-800 border border-stone-700 text-[10px] text-stone-300 font-medium">VISA</span>
@@ -513,10 +446,8 @@
        QUICK-VIEW PRODUCT MODAL
        ===================================================================== -->
   <div id="quick-view-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
-    <!-- Backdrop -->
     <div onclick="closeQuickView()" class="fixed inset-0 bg-stone-950/60 backdrop-blur-sm transition-opacity"></div>
-    
-    <!-- Modal Dialog -->
+
     <div class="relative bg-stone-50 rounded-3xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto grid grid-cols-1 md:grid-cols-12 z-10 border border-stone-200">
       <button onclick="closeQuickView()" aria-label="Close modal" class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-white/90 text-stone-800 hover:bg-stone-900 hover:text-white flex items-center justify-center shadow-sm transition">
         <i data-lucide="x" class="w-4 h-4"></i>
@@ -539,14 +470,16 @@
               <span id="qv-reviews" class="text-stone-400 font-normal">(64 reviews)</span>
             </div>
           </div>
+
           <h3 id="qv-title" class="font-serif text-2xl sm:text-3xl text-stone-900 mb-1.5">Product Title</h3>
+
           <div class="flex items-center gap-3 mb-4">
             <p id="qv-price" class="text-lg font-medium text-stone-900">$295.00 USD</p>
             <span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-              In Stock &mdash; Ready to Ship
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> In Stock &mdash; Ready to Ship
             </span>
           </div>
+
           <p id="qv-description" class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-5">
             Detailed garment description.
           </p>
@@ -597,16 +530,13 @@
        SLIDE-OUT SHOPPING BAG DRAWER
        ===================================================================== -->
   <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
-    <!-- Backdrop -->
     <div id="cart-backdrop" class="fixed inset-0 bg-stone-950/60 backdrop-blur-sm transition-opacity"></div>
 
-    <!-- Drawer Panel -->
     <aside class="fixed inset-y-0 right-0 max-w-md w-full bg-stone-50 shadow-2xl z-10 flex flex-col border-l border-stone-200">
-      <!-- Drawer Header -->
       <div class="px-6 py-5 bg-white border-b border-stone-200 flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <h3 class="font-serif text-2xl text-stone-900">Shopping Bag</h3>
-          <span id="drawer-count" class="text-xs text-stone-500 bg-stone-100 px-2.5 py-0.5 rounded-full">1 item</span>
+          <span id="drawer-count" class="text-xs text-stone-500 bg-stone-100 px-2.5 py-0.5 rounded-full">0 items</span>
         </div>
         <button id="cart-close-btn" aria-label="Close Shopping Bag" class="w-9 h-9 rounded-full text-stone-600 hover:bg-stone-100 flex items-center justify-center transition">
           <i data-lucide="x" class="w-4 h-4"></i>
@@ -616,10 +546,10 @@
       <!-- Free Express Shipping Progress Bar -->
       <div class="px-6 py-3.5 bg-stone-100/90 border-b border-stone-200/80">
         <p id="shipping-progress-text" class="text-xs text-stone-700 mb-2">
-          Add $55 more for complimentary express shipping
+          Add $200.00 more for complimentary express shipping
         </p>
         <div class="w-full h-1.5 bg-stone-200 rounded-full overflow-hidden">
-          <div id="shipping-progress-bar" class="h-full bg-stone-900 rounded-full transition-all duration-300" style="width: 72%;"></div>
+          <div id="shipping-progress-bar" class="h-full bg-stone-900 rounded-full transition-all duration-300" style="width: 0%;"></div>
         </div>
       </div>
 
@@ -628,7 +558,7 @@
         <!-- Populated dynamically via renderCart() -->
       </div>
 
-      <!-- Drawer Footer / Itemized Subtotal, Tax, Shipping & Policy Links -->
+      <!-- Drawer Footer -->
       <div id="cart-footer" class="p-6 border-t border-stone-200 bg-white space-y-4">
         <div class="space-y-1.5 text-xs">
           <div class="flex justify-between text-stone-500">
@@ -654,19 +584,15 @@
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
 
-        <!-- Mandatory Pre-Checkout Policy Transparency Links -->
         <p class="text-[11px] text-stone-500 text-center leading-relaxed">
-          By proceeding, you agree to our
-          <button type="button" onclick="openPolicyModal('terms')" class="underline text-stone-700 hover:text-stone-950">Terms of Service</button>,
-          <button type="button" onclick="openPolicyModal('privacy')" class="underline text-stone-700 hover:text-stone-950">Privacy Policy</button>, and
-          <button type="button" onclick="openPolicyModal('returns')" class="underline text-stone-700 hover:text-stone-950">30-Day Return Policy</button>.
+          By proceeding, you agree to our <button type="button" onclick="openPolicyModal('terms')" class="underline text-stone-700 hover:text-stone-950">Terms of Service</button>, <button type="button" onclick="openPolicyModal('privacy')" class="underline text-stone-700 hover:text-stone-950">Privacy Policy</button>, and <button type="button" onclick="openPolicyModal('returns')" class="underline text-stone-700 hover:text-stone-950">30-Day Return Policy</button>.
         </p>
       </div>
     </aside>
   </div>
 
   <!-- =====================================================================
-       SIMULATED CHECKOUT MODAL (WITH PAYMENT SELECTION & POLICY DISCLOSURE)
+       SIMULATED CHECKOUT MODAL
        ===================================================================== -->
   <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
     <div onclick="closeCheckoutModal()" class="fixed inset-0 bg-stone-950/60 backdrop-blur-sm"></div>
@@ -678,7 +604,7 @@
       <div id="checkout-form-view">
         <span class="text-[11px] uppercase tracking-[0.2em] text-stone-500">Atelier Apparel Retail Pvt. Ltd. &bull; Secure Checkout</span>
         <h3 class="font-serif text-3xl text-stone-900 mt-1 mb-5">Complete Your Order</h3>
-        
+
         <form onsubmit="submitSimulatedOrder(event)" class="space-y-4">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
@@ -701,7 +627,6 @@
             <input type="text" required placeholder="24 Rue Saint-Honoré, 75001 Paris" class="w-full bg-white border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-stone-900" />
           </div>
 
-          <!-- Payment Method Selection -->
           <div>
             <label class="block text-[11px] uppercase tracking-wider text-stone-500 mb-1.5">Payment Method</label>
             <div class="grid grid-cols-3 gap-2">
@@ -726,7 +651,6 @@
             </div>
           </div>
 
-          <!-- Itemized Order Summary Box -->
           <div class="bg-stone-100 rounded-2xl p-4 space-y-1.5 border border-stone-200 text-xs">
             <div class="flex justify-between text-stone-600">
               <span>Items + Shipping + Est. Tax</span>
@@ -742,11 +666,7 @@
           </div>
 
           <p class="text-[11px] text-stone-500 leading-relaxed">
-            By clicking <strong class="text-stone-700">Complete Order</strong>, you confirm you have reviewed our
-            <button type="button" onclick="openPolicyModal('returns')" class="underline text-stone-800">30-Day Refund &amp; Return Policy</button>,
-            <button type="button" onclick="openPolicyModal('shipping')" class="underline text-stone-800">Shipping Policy</button>,
-            <button type="button" onclick="openPolicyModal('privacy')" class="underline text-stone-800">Privacy Policy</button>, and
-            <button type="button" onclick="openPolicyModal('terms')" class="underline text-stone-800">Terms &amp; Conditions</button>.
+            By clicking <strong class="text-stone-700">Complete Order</strong>, you confirm you have reviewed our <button type="button" onclick="openPolicyModal('returns')" class="underline text-stone-800">30-Day Refund &amp; Return Policy</button>, <button type="button" onclick="openPolicyModal('shipping')" class="underline text-stone-800">Shipping Policy</button>, <button type="button" onclick="openPolicyModal('privacy')" class="underline text-stone-800">Privacy Policy</button>, and <button type="button" onclick="openPolicyModal('terms')" class="underline text-stone-800">Terms &amp; Conditions</button>.
           </p>
 
           <button type="submit" class="w-full py-3.5 rounded-full bg-stone-900 text-stone-50 text-xs uppercase tracking-[0.16em] font-medium hover:bg-stone-800 transition">
@@ -776,12 +696,11 @@
   </div>
 
   <!-- =====================================================================
-       LEGAL, POLICY & COMPANY INFO MODAL (META ADS COMPLIANCE)
+       LEGAL, POLICY & COMPANY INFO MODAL
        ===================================================================== -->
   <div id="policy-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
     <div onclick="closePolicyModal()" class="fixed inset-0 bg-stone-950/65 backdrop-blur-sm"></div>
     <div class="relative bg-stone-50 rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl z-10 border border-stone-200 overflow-hidden">
-      <!-- Policy Modal Header + Tab Switcher -->
       <div class="p-6 pb-4 bg-white border-b border-stone-200">
         <div class="flex items-center justify-between gap-4 mb-4">
           <div>
@@ -792,7 +711,7 @@
             <i data-lucide="x" class="w-4 h-4"></i>
           </button>
         </div>
-        <!-- Quick Switch Policy Tabs -->
+
         <div class="flex flex-wrap gap-1.5">
           <button data-policy-tab="privacy" onclick="openPolicyModal('privacy')" class="policy-tab-btn px-3 py-1.5 rounded-full text-xs font-medium bg-stone-900 text-stone-50 transition">Privacy Policy</button>
           <button data-policy-tab="terms" onclick="openPolicyModal('terms')" class="policy-tab-btn px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-stone-700 hover:bg-stone-200 transition">Terms &amp; Conditions</button>
@@ -802,904 +721,46 @@
         </div>
       </div>
 
-      <!-- Policy Modal Scrollable Body -->
-      <div id="policy-modal-body" class="p-6 sm:p-8 overflow-y-auto space-y-4 text-xs sm:text-sm text-stone-700 leading-relaxed">
-        <!-- Populated dynamically via POLICY_CONTENT -->
-      </div>
-
-      <!-- Policy Modal Footer -->
-      <div class="px-6 py-4 bg-white border-t border-stone-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
-        <span>Last Updated: December 2026 &bull; support@atelier-apparel.example</span>
-        <button onclick="closePolicyModal()" class="px-5 py-2 rounded-full bg-stone-900 text-stone-50 text-xs font-medium hover:bg-stone-800 transition">
-          Close Window
-        </button>
-      </div>
+      <div id="policy-modal-body" class="p-6 overflow-y-auto text-sm text-stone-600 space-y-4 leading-relaxed"></div>
     </div>
   </div>
 
-  <!-- =====================================================================
-       NON-INTRUSIVE GDPR / CCPA & META PIXEL COOKIE CONSENT BANNER
-       ===================================================================== -->
-  <div id="cookie-consent-banner" class="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:max-w-md z-40 bg-stone-900 text-stone-100 rounded-2xl p-5 shadow-2xl border border-stone-700/80 transition-all duration-300">
-    <div class="flex items-start justify-between gap-3 mb-2">
-      <div class="flex items-center gap-2">
-        <i data-lucide="shield-check" class="w-4 h-4 text-stone-300 shrink-0"></i>
-        <h4 class="text-xs uppercase tracking-widest font-semibold text-stone-50">Privacy &amp; Cookie Preferences</h4>
-      </div>
-    </div>
-    <p class="text-xs text-stone-300 leading-relaxed mb-4">
-      We use essential cookies to operate your shopping bag and optional analytics/advertising cookies (including the Meta Pixel) to personalize recommendations and measure campaign performance. Read our
-      <button type="button" onclick="openPolicyModal('privacy')" class="underline text-stone-100 hover:text-white">Privacy Policy</button>.
+  <!-- Cookie Preferences Banner -->
+  <div id="cookie-banner" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-40 hidden bg-stone-900 text-stone-100 border border-stone-700 rounded-2xl p-4 shadow-xl">
+    <p class="text-xs text-stone-300 leading-relaxed mb-3">
+      We use essential browser storage for your shopping bag and optional analytics cookies to improve your experience.
     </p>
-    <div class="flex flex-wrap items-center gap-2">
-      <button onclick="handleCookieChoice('all')" class="flex-1 py-2 px-4 rounded-full bg-stone-50 text-stone-900 text-xs font-medium hover:bg-stone-200 transition">
-        Accept All
-      </button>
-      <button onclick="handleCookieChoice('essential')" class="flex-1 py-2 px-4 rounded-full border border-stone-600 text-stone-200 text-xs font-medium hover:border-stone-300 hover:text-white transition">
-        Essential Only
-      </button>
+    <div class="flex items-center justify-end gap-2">
+      <button onclick="setCookieConsent('essential')" class="px-3.5 py-1.5 rounded-full border border-stone-600 text-xs text-stone-200 hover:border-stone-400 transition">Essential Only</button>
+      <button onclick="setCookieConsent('all')" class="px-3.5 py-1.5 rounded-full bg-stone-50 text-stone-900 text-xs font-medium hover:bg-stone-200 transition">Accept All</button>
     </div>
   </div>
 
-  <!-- Toast Notification Banner -->
-  <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
-    <div class="bg-stone-900 text-stone-50 px-5 py-3 rounded-full shadow-xl text-xs font-medium flex items-center gap-2.5 border border-stone-700">
-      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
-      <span id="toast-message">Added to your bag</span>
-    </div>
-  </div>
-
-  <!-- =====================================================================
-       APPLICATION LOGIC & PRODUCT CATALOG DATA
-       ===================================================================== -->
   <script>
-    // Curated High-Fashion Product Catalog with realistic Unsplash photography
     const PRODUCTS = [
-      {
-        id: 'AT-001',
-        title: 'Belted Double-Face Wool Coat',
-        category: 'Outerwear',
-        gender: 'Women',
-        price: 385,
-        rating: 4.9,
-        reviews: 84,
-        isNew: true,
-        fabric: '100% Traceable Italian Virgin Wool',
-        description: 'Hand-finished double-face wool coat with dropped shoulders, wide notched lapels, and a detachable self-tie belt for architectural drape.',
-        image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Oatmeal', hex: '#D8CFC2' },
-          { name: 'Obsidian', hex: '#1C1B19' }
-        ],
-        sizes: ['XS', 'S', 'M', 'L']
-      },
-      {
-        id: 'AT-002',
-        title: 'Structured Merino Trench',
-        category: 'Outerwear',
-        gender: 'Men',
-        price: 420,
-        rating: 4.8,
-        reviews: 52,
-        isNew: true,
-        fabric: '85% Merino Wool, 15% Recycled Polyamide',
-        description: 'Water-repellent brushed merino gabardine trench featuring concealed horn buttons, storm welt pockets, and cupro lining.',
-        image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Espresso', hex: '#3B2F2F' },
-          { name: 'Sandstone', hex: '#C6B8A3' }
-        ],
-        sizes: ['S', 'M', 'L', 'XL']
-      },
-      {
-        id: 'AT-003',
-        title: 'Pleated Wide-Leg Wool Trousers',
-        category: 'Women',
-        gender: 'Women',
-        price: 215,
-        rating: 4.9,
-        reviews: 112,
-        isNew: false,
-        fabric: '100% Super 120s Tropical Wool',
-        description: 'High-waisted tailored trousers pressed with sharp front pleats and a fluid full-length leg.',
-        image: 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Charcoal', hex: '#363533' },
-          { name: 'Ecru', hex: '#EFECE6' }
-        ],
-        sizes: ['XS', 'S', 'M', 'L', 'XL']
-      },
-      {
-        id: 'AT-004',
-        title: 'Heavyweight Organic Cotton Tee',
-        category: 'Essentials',
-        gender: 'Men',
-        price: 75,
-        rating: 4.7,
-        reviews: 198,
-        isNew: false,
-        fabric: '100% GOTS-Certified Combed Cotton (290 GSM)',
-        description: 'Boxy architectural T-shirt knitted from dense long-staple organic cotton with a structured rib collar.',
-        image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Chalk White', hex: '#F7F6F2' },
-          { name: 'Washed Black', hex: '#232220' },
-          { name: 'Sage', hex: '#8A9386' }
-        ],
-        sizes: ['XS', 'S', 'M', 'L', 'XL']
-      },
-      {
-        id: 'AT-005',
-        title: 'Raw Silk Relaxed Column Shirt',
-        category: 'Women',
-        gender: 'Women',
-        price: 195,
-        rating: 4.8,
-        reviews: 67,
-        isNew: true,
-        fabric: '100% Mulberry Raw Silk Noil',
-        description: 'Textured raw silk button-down with mother-of-pearl closures, elongated cuffs, and a curved shirttail hem.',
-        image: 'https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Ivory', hex: '#F3EFE6' },
-          { name: 'Terracotta', hex: '#9E5B46' }
-        ],
-        sizes: ['XS', 'S', 'M', 'L']
-      },
-      {
-        id: 'AT-006',
-        title: 'Relaxed Linen Overshirt',
-        category: 'Men',
-        gender: 'Men',
-        price: 165,
-        rating: 4.8,
-        reviews: 91,
-        isNew: false,
-        fabric: '100% Belgian Flax Linen',
-        description: 'Garment-washed heavyweight Belgian linen overshirt designed for effortless layering over knitwear or tees.',
-        image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Olive', hex: '#555B4B' },
-          { name: 'Stone', hex: '#D6CFC2' }
-        ],
-        sizes: ['S', 'M', 'L', 'XL']
-      },
-      {
-        id: 'AT-007',
-        title: 'Cashmere Ribbed Turtleneck',
-        category: 'Essentials',
-        gender: 'Women',
-        price: 260,
-        rating: 5.0,
-        reviews: 73,
-        isNew: true,
-        fabric: '100% Grade-A Inner Mongolian Cashmere',
-        description: 'Plush 7-gauge ribbed cashmere knit with a fold-over funnel neck and saddle shoulders.',
-        image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Camel', hex: '#B9936C' },
-          { name: 'Slate', hex: '#4B5056' }
-        ],
-        sizes: ['XS', 'S', 'M', 'L']
-      },
-      {
-        id: 'AT-008',
-        title: 'Tailored Single-Breasted Blazer',
-        category: 'Men',
-        gender: 'Men',
-        price: 340,
-        rating: 4.9,
-        reviews: 45,
-        isNew: false,
-        fabric: '98% Virgin Wool, 2% Elastane',
-        description: 'Half-canvassed single-breasted blazer with natural shoulder padding and functional surgeon cuffs.',
-        image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=85',
-        hoverImage: 'https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=85',
-        colors: [
-          { name: 'Midnight Navy', hex: '#1E2430' },
-          { name: 'Graphite', hex: '#3A3A3A' }
-        ],
-        sizes: ['S', 'M', 'L', 'XL']
-      }
+      { id: 1, title: "Belted Double-Face Coat", category: "Outerwear", price: 385, badge: "New", rating: 4.9, reviews: 64, fabric: "100% Virgin Italian Wool", colors: ["Charcoal", "Camel"], sizes: ["XS", "S", "M", "L"], image: "https://unsplash.com", description: "Hand-finished double-face wool coat with dropped shoulders and a removable self-tie belt." },
+      { id: 2, title: "Architectural Wool Blazer", category: "Women", price: 290, badge: "Bestseller", rating: 4.8, reviews: 42, fabric: "96% Virgin Wool, 4% Elastane", colors: ["Obsidian", "Stone"], sizes: ["XS", "S", "M", "L", "XL"], image: "https://unsplash.com", description: "Single-breasted blazer tailored with sculpted waist darts and horn buttons." },
+      { id: 3, title: "Pleated Wide-Leg Trousers", category: "Women", price: 185, badge: "", rating: 4.7, reviews: 38, fabric: "100% European Linen-Wool Blend", colors: ["Oatmeal", "Espresso"], sizes: ["XS", "S", "M", "L"], image: "https://unsplash.com", description: "High-waisted full-length trousers with deep front pleats and fluid drape." },
+      { id: 4, title: "Structured Field Overshirt", category: "Men", price: 210, badge: "New", rating: 4.9, reviews: 29, fabric: "100% Brushed Organic Cotton Twill", colors: ["Olive", "Ecru"], sizes: ["S", "M", "L", "XL"], image: "https://unsplash.com", description: "Mid-weight utility overshirt featuring concealed placket and gusseted chest pockets." },
+      { id: 5, title: "Heavyweight Supima Tee", category: "Essentials", price: 65, badge: "", rating: 4.8, reviews: 112, fabric: "100% Organic Supima Cotton (280 GSM)", colors: ["Chalk", "Ink", "Taupe"], sizes: ["XS", "S", "M", "L", "XL"], image: "https://unsplash.com", description: "Boxy crewneck essential knitted from long-staple cotton with a dense ribbed collar." },
+      { id: 6, title: "Merino Mock-Neck Sweater", category: "Essentials", price: 155, badge: "", rating: 4.9, reviews: 57, fabric: "100% Extra-Fine Merino Wool", colors: ["Heather Gray", "Black"], sizes: ["XS", "S", "M", "L", "XL"], image: "https://unsplash.com", description: "Fine-gauge knit pullover engineered for clean layering under tailored outerwear." },
+      { id: 7, title: "Raw Silk Column Dress", category: "Women", price: 260, badge: "New", rating: 4.8, reviews: 19, fabric: "100% Textured Raw Mulberry Silk", colors: ["Ivory", "Slate"], sizes: ["XS", "S", "M", "L"], image: "https://unsplash.com", description: "Minimalist bias-cut midi silhouette with subtle natural slub texture." },
+      { id: 8, title: "Tailored Wool Topcoat", category: "Men", price: 420, badge: "", rating: 5.0, reviews: 31, fabric: "85% Virgin Wool, 15% Cashmere", colors: ["Charcoal", "Navy"], sizes: ["S", "M", "L", "XL"], image: "https://unsplash.com", description: "Full-length single-breasted overcoat with notched lapels and cupro lining." }
     ];
 
-    // Legal & Policy Copy for Meta Ads Transparency Modals
-    const POLICY_CONTENT = {
+    const POLICIES = {
       privacy: {
-        title: 'Privacy Policy & Cookie Notice',
-        html: `
-          <p><strong>Effective Date:</strong> December 2026 &mdash; Operated by <strong>Atelier Apparel Retail Pvt. Ltd.</strong> ("ATELIER", "we", "us").</p>
-          <h4 class="font-semibold text-stone-900 pt-2">1. Information We Collect</h4>
-          <p>When you browse our catalog or place an order, we collect information you provide directly (name, shipping address, email address, and order preferences) as well as technical telemetry (device type, browser, IP address, and referral parameters such as UTM tags).</p>
-          <h4 class="font-semibold text-stone-900 pt-2">2. How We Use Cookies &amp; Meta Technologies</h4>
-          <p>We use essential session storage to maintain your shopping bag and wishlist. With your consent, we use analytics and advertising tools, including the <strong>Meta Pixel</strong>, to measure ad effectiveness and deliver relevant apparel recommendations.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">3. Your Privacy Rights &amp; Contact</h4>
-          <p>You may withdraw cookie consent anytime via <em>Cookie Preferences</em> in the footer, or request access, correction, or deletion of your personal data by emailing <a href="mailto:support@atelier-apparel.example" class="underline text-stone-900">support@atelier-apparel.example</a>.</p>
-        `
+        title: "Privacy Policy & Cookie Notice",
+        html: "<p><strong>Effective Date:</strong> January 1, 2026. Atelier Apparel Retail Pvt. Ltd. respects your privacy and processes personal information solely to fulfill orders, provide customer support, and improve storefront performance.</p><p><strong>Data Collected:</strong> Contact and shipping details entered at checkout, order history, and optional analytics events when consented.</p><p><strong>Your Rights:</strong> Request access, correction, or deletion of your data anytime at <strong>support@atelier-apparel.example</strong>.</p>"
       },
       terms: {
-        title: 'Terms & Conditions of Sale',
-        html: `
-          <p>These Terms govern your access to and purchases from <strong>ATELIER</strong>, operated by <strong>Atelier Apparel Retail Pvt. Ltd.</strong>, Suite 402, Heritage House, 14 Lavelle Road, Bengaluru 560001, India.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">1. Product Descriptions &amp; Pricing</h4>
-          <p>All prices are listed in United States Dollars (USD $). Applicable taxes and shipping fees are calculated transparently prior to checkout completion.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">2. Order Acceptance</h4>
-          <p>We reserve the right to limit quantities or cancel orders in the event of inventory discrepancies or suspected unauthorized payment activity, with an immediate 100% refund.</p>
-        `
+        title: "Terms & Conditions of Sale",
+        html: "<p>All prices are listed in USD (\$). Applicable taxes and shipping fees are itemized clearly prior to payment confirmation.</p><p>Orders are subject to stock availability and verification. We reserve the right to cancel and fully refund any order affected by pricing or inventory errors.</p>"
       },
       returns: {
-        title: 'Refund, Return & Exchange Policy (30 Days)',
-        html: `
-          <p>We offer a <strong>30-day hassle-free return and size exchange guarantee</strong> from the date of delivery.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">1. Eligibility</h4>
-          <p>Garments must be unworn, unwashed, unaltered, and returned in original packaging with all Atelier hangtags attached.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">2. Refund Timeline</h4>
-          <p>Once your return arrives at our studio and passes inspection, refunds are issued to your original payment method within <strong>3&ndash;5 business days</strong>.</p>
-        `
+        title: "Refund, Return & Exchange Policy",
+        html: "<p><strong>30-Day Return Window:</strong> Unworn, unwashed garments with original tags attached may be returned or exchanged within 30 days of delivery at no return shipping cost.</p><p><strong>Refund Timeline:</strong> Refunds are issued to the original payment method within 5&ndash;7 business days after inspection.</p>"
       },
       shipping: {
-        title: 'Shipping & Delivery Policy',
-        html: `
-          <p>All in-stock orders are dispatched from our studio within <strong>1&ndash;2 business days</strong>.</p>
-          <h4 class="font-semibold text-stone-900 pt-2">1. Rates &amp; Transit Times</h4>
-          <ul class="list-disc pl-5 space-y-1">
-            <li><strong>Orders $200 USD and above:</strong> Complimentary Express Courier (2&ndash;4 business days).</li>
-            <li><strong>Orders under $200 USD:</strong> Flat-rate $15.00 USD Standard Tracked Delivery (4&ndash;7 business days).</li>
-          </ul>
-        `
-      },
-      contact: {
-        title: 'Registered Business & Customer Support',
-        html: `
-          <p><strong>Legal Entity:</strong> Atelier Apparel Retail Pvt. Ltd.</p>
-          <p><strong>Registered Office:</strong> Suite 402, Heritage House, 14 Lavelle Road, Bengaluru, Karnataka 560001, India</p>
-          <p><strong>Tax Registration (GSTIN):</strong> 29AABCA8492K1Z5</p>
-          <p><strong>Customer Support Email:</strong> <a href="mailto:support@atelier-apparel.example" class="underline text-stone-900">support@atelier-apparel.example</a></p>
-          <p><strong>Telephone:</strong> +91 80 4120 8890 (Mon &ndash; Sat, 10:00 AM &ndash; 6:00 PM IST)</p>
-        `
-      }
-    };
-
-    // Application State
-    let state = {
-      category: 'All',
-      size: null,
-      maxPrice: 500,
-      search: '',
-      sort: 'featured',
-      wishlistOnly: false,
-      wishlist: JSON.parse(localStorage.getItem('atelier_wishlist') || '[]'),
-      cart: JSON.parse(localStorage.getItem('atelier_cart') || '[]'),
-      activeProduct: null,
-      selectedColor: null,
-      selectedSize: null
-    };
-
-    // Initialize Storefront
-    document.addEventListener('DOMContentLoaded', () => {
-      bindEvents();
-      updateBadges();
-      renderProducts();
-      renderCart();
-      initCookieBanner();
-      if (window.lucide) window.lucide.createIcons();
-    });
-
-    function bindEvents() {
-      // Category buttons across header, mobile menu, and pills
-      document.querySelectorAll('[data-category]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          filterByCategory(btn.getAttribute('data-category'));
-          const mobileNav = document.getElementById('mobile-nav-panel');
-          if (mobileNav) mobileNav.classList.add('hidden');
-        });
-      });
-
-      // Mobile menu & mobile search toggles
-      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-      if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-          document.getElementById('mobile-nav-panel')?.classList.toggle('hidden');
-        });
-      }
-
-      const mobileSearchToggle = document.getElementById('mobile-search-toggle');
-      if (mobileSearchToggle) {
-        mobileSearchToggle.addEventListener('click', () => {
-          document.getElementById('mobile-search-bar')?.classList.toggle('hidden');
-        });
-      }
-
-      // Search inputs
-      const handleSearch = (e) => {
-        state.search = e.target.value.trim().toLowerCase();
-        renderProducts();
-      };
-      document.getElementById('search-input')?.addEventListener('input', handleSearch);
-      document.getElementById('mobile-search-input')?.addEventListener('input', handleSearch);
-
-      // Sort selector
-      document.getElementById('sort-select')?.addEventListener('change', (e) => {
-        state.sort = e.target.value;
-        renderProducts();
-      });
-
-      // Toggle filter panel
-      document.getElementById('toggle-filter-panel')?.addEventListener('click', () => {
-        document.getElementById('filter-panel')?.classList.toggle('hidden');
-      });
-
-      // Size filter buttons
-      document.querySelectorAll('.size-filter-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const sz = btn.getAttribute('data-size');
-          state.size = state.size === sz ? null : sz;
-          updateFilterUI();
-          renderProducts();
-        });
-      });
-
-      // Price range slider
-      const priceSlider = document.getElementById('price-range-slider');
-      if (priceSlider) {
-        priceSlider.addEventListener('input', (e) => {
-          state.maxPrice = Number(e.target.value);
-          const label = document.getElementById('price-range-value');
-          if (label) label.textContent = state.maxPrice >= 500 ? '$500+' : `$${state.maxPrice}`;
-          updateFilterUI();
-          renderProducts();
-        });
-      }
-
-      // Wishlist toggles
-      const toggleWishlistFilter = () => {
-        state.wishlistOnly = !state.wishlistOnly;
-        updateFilterUI();
-        renderProducts();
-      };
-      document.getElementById('wishlist-toggle-btn')?.addEventListener('click', toggleWishlistFilter);
-      document.getElementById('filter-wishlist-only')?.addEventListener('click', toggleWishlistFilter);
-
-      // Cart drawer open / close
-      document.getElementById('cart-open-btn')?.addEventListener('click', openCartDrawer);
-      document.getElementById('cart-close-btn')?.addEventListener('click', closeCartDrawer);
-      document.getElementById('cart-backdrop')?.addEventListener('click', closeCartDrawer);
-    }
-
-    function filterByCategory(category) {
-      state.category = category;
-      const heading = document.getElementById('catalog-heading');
-      if (heading) heading.textContent = category === 'All' ? 'All Silhouettes' : `${category} Collection`;
-      updateFilterUI();
-      renderProducts();
-    }
-
-    function resetAllFilters(e) {
-      if (e) e.preventDefault();
-      state.category = 'All';
-      state.size = null;
-      state.maxPrice = 500;
-      state.search = '';
-      state.sort = 'featured';
-      state.wishlistOnly = false;
-
-      const searchIn = document.getElementById('search-input');
-      const mobileSearchIn = document.getElementById('mobile-search-input');
-      const slider = document.getElementById('price-range-slider');
-      const priceVal = document.getElementById('price-range-value');
-      const sortSel = document.getElementById('sort-select');
-      const heading = document.getElementById('catalog-heading');
-
-      if (searchIn) searchIn.value = '';
-      if (mobileSearchIn) mobileSearchIn.value = '';
-      if (slider) slider.value = 500;
-      if (priceVal) priceVal.textContent = '$500+';
-      if (sortSel) sortSel.value = 'featured';
-      if (heading) heading.textContent = 'All Silhouettes';
-
-      updateFilterUI();
-      renderProducts();
-    }
-
-    function updateFilterUI() {
-      // Desktop nav active state
-      document.querySelectorAll('.nav-cat-btn').forEach(btn => {
-        const active = btn.getAttribute('data-category') === state.category;
-        btn.classList.toggle('text-stone-900', active);
-        btn.classList.toggle('border-stone-900', active);
-        btn.classList.toggle('text-stone-500', !active);
-        btn.classList.toggle('border-transparent', !active);
-      });
-
-      // Pill category active state
-      document.querySelectorAll('.pill-cat-btn').forEach(btn => {
-        const active = btn.getAttribute('data-category') === state.category;
-        btn.classList.toggle('bg-stone-900', active);
-        btn.classList.toggle('text-stone-50', active);
-        btn.classList.toggle('bg-stone-100', !active);
-        btn.classList.toggle('text-stone-700', !active);
-      });
-
-      // Size buttons
-      document.querySelectorAll('.size-filter-btn').forEach(btn => {
-        const active = btn.getAttribute('data-size') === state.size;
-        btn.classList.toggle('bg-stone-900', active);
-        btn.classList.toggle('text-stone-50', active);
-        btn.classList.toggle('border-stone-900', active);
-        btn.classList.toggle('bg-white', !active);
-        btn.classList.toggle('text-stone-700', !active);
-      });
-
-      // Wishlist button state
-      const wlBtn = document.getElementById('filter-wishlist-only');
-      if (wlBtn) {
-        wlBtn.classList.toggle('bg-stone-900', state.wishlistOnly);
-        wlBtn.classList.toggle('text-stone-50', state.wishlistOnly);
-        wlBtn.classList.toggle('bg-white', !state.wishlistOnly);
-        wlBtn.classList.toggle('text-stone-700', !state.wishlistOnly);
-      }
-
-      // Count active filters
-      let activeCount = 0;
-      if (state.category !== 'All') activeCount++;
-      if (state.size) activeCount++;
-      if (state.maxPrice < 500) activeCount++;
-      if (state.wishlistOnly) activeCount++;
-      if (state.search) activeCount++;
-
-      const countBadge = document.getElementById('active-filter-count');
-      const clearBtn = document.getElementById('clear-filters-btn');
-      if (countBadge) {
-        countBadge.textContent = String(activeCount);
-        countBadge.classList.toggle('hidden', activeCount === 0);
-      }
-      if (clearBtn) {
-        clearBtn.classList.toggle('hidden', activeCount === 0);
-      }
-    }
-
-    function renderProducts() {
-      const grid = document.getElementById('product-grid');
-      const emptyState = document.getElementById('empty-state');
-      const resultsCount = document.getElementById('results-count');
-      if (!grid) return;
-
-      let filtered = PRODUCTS.filter(p => {
-        if (state.category !== 'All' && p.category !== state.category && p.gender !== state.category) return false;
-        if (state.size && !p.sizes.includes(state.size)) return false;
-        if (state.maxPrice < 500 && p.price > state.maxPrice) return false;
-        if (state.wishlistOnly && !state.wishlist.includes(p.id)) return false;
-        if (state.search) {
-          const hay = `${p.title} ${p.category} ${p.description} ${p.fabric}`.toLowerCase();
-          if (!hay.includes(state.search)) return false;
-        }
-        return true;
-      });
-
-      if (state.sort === 'price-asc') filtered.sort((a, b) => a.price - b.price);
-      if (state.sort === 'price-desc') filtered.sort((a, b) => b.price - a.price);
-      if (state.sort === 'newest') filtered.sort((a, b) => Number(b.isNew) - Number(a.isNew));
-
-      if (resultsCount) {
-        resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? 'piece' : 'pieces'}`;
-      }
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState?.classList.remove('hidden');
-        return;
-      }
-
-      emptyState?.classList.add('hidden');
-      grid.innerHTML = filtered.map(product => {
-        const isSaved = state.wishlist.includes(product.id);
-        return `
-          <article class="group flex flex-col">
-            <div class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-stone-200 mb-3.5 cursor-pointer" onclick="openQuickView('${product.id}')">
-              <img
-                src="${product.image}"
-                onerror="this.src='https://placehold.co/600x800/E6E2D8/292724?text=ATELIER'"
-                alt="${product.title}"
-                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-              <img
-                src="${product.hoverImage}"
-                onerror="this.style.display='none'"
-                alt="${product.title} alternate view"
-                class="w-full h-full object-cover absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-              />
-              ${product.isNew ? `<span class="absolute top-3 left-3 bg-stone-900/90 text-stone-50 text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full">New</span>` : ''}
-              <button
-                type="button"
-                aria-label="Save to Wishlist"
-                onclick="event.stopPropagation(); toggleWishlist('${product.id}')"
-                class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-stone-800 flex items-center justify-center shadow-sm transition"
-              >
-                <i data-lucide="heart" class="w-4 h-4 ${isSaved ? 'fill-stone-900 text-stone-900' : ''}"></i>
-              </button>
-              <button
-                type="button"
-                onclick="event.stopPropagation(); openQuickView('${product.id}')"
-                class="absolute bottom-3 inset-x-3 py-2.5 rounded-full bg-stone-950/85 backdrop-blur-sm text-stone-50 text-[11px] uppercase tracking-widest font-medium opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"
-              >
-                Quick View &amp; Sizes
-              </button>
-            </div>
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <p class="text-[11px] uppercase tracking-wider text-stone-400">${product.category}</p>
-                <h3 onclick="openQuickView('${product.id}')" class="text-sm font-medium text-stone-900 hover:underline cursor-pointer mt-0.5">${product.title}</h3>
-              </div>
-              <span class="text-sm font-medium text-stone-900 shrink-0">$${product.price}</span>
-            </div>
-            <div class="flex items-center justify-between mt-2">
-              <div class="flex items-center gap-1.5">
-                ${product.colors.map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-stone-300" style="background-color: ${c.hex};"></span>`).join('')}
-              </div>
-              <span class="text-[11px] text-stone-400">${product.sizes.join(' / ')}</span>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-      if (window.lucide) window.lucide.createIcons();
-    }
-
-    function toggleWishlist(productId) {
-      const idx = state.wishlist.indexOf(productId);
-      if (idx > -1) {
-        state.wishlist.splice(idx, 1);
-        showToast('Removed from saved items');
-      } else {
-        state.wishlist.push(productId);
-        showToast('Saved to your wishlist');
-      }
-      localStorage.setItem('atelier_wishlist', JSON.stringify(state.wishlist));
-      updateBadges();
-      renderProducts();
-    }
-
-    function openQuickView(productId) {
-      const product = PRODUCTS.find(p => p.id === productId);
-      if (!product) return;
-
-      state.activeProduct = product;
-      state.selectedColor = product.colors[0].name;
-      state.selectedSize = product.sizes[1] || product.sizes[0];
-
-      document.getElementById('qv-image').src = product.image;
-      document.getElementById('qv-category').textContent = `${product.gender} / ${product.category}`;
-      document.getElementById('qv-rating').textContent = product.rating.toFixed(1);
-      document.getElementById('qv-reviews').textContent = `(${product.reviews} reviews)`;
-      document.getElementById('qv-title').textContent = product.title;
-      document.getElementById('qv-price').textContent = `$${product.price.toFixed(2)} USD`;
-      document.getElementById('qv-description').textContent = product.description;
-      document.getElementById('qv-fabric').textContent = product.fabric;
-
-      const badge = document.getElementById('qv-badge');
-      badge.classList.toggle('hidden', !product.isNew);
-
-      renderQuickViewSelectors();
-
-      const modal = document.getElementById('quick-view-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-
-      window.trackMetaEvent('ViewContent', {
-        content_ids: [product.id],
-        content_name: product.title,
-        content_type: 'product',
-        value: product.price,
-        currency: 'USD'
-      });
-
-      if (window.lucide) window.lucide.createIcons();
-    }
-
-    function renderQuickViewSelectors() {
-      const p = state.activeProduct;
-      if (!p) return;
-
-      document.getElementById('qv-selected-color').textContent = state.selectedColor;
-      document.getElementById('qv-colors').innerHTML = p.colors.map(c => `
-        <button
-          type="button"
-          onclick="state.selectedColor='${c.name}'; renderQuickViewSelectors();"
-          class="w-7 h-7 rounded-full border-2 transition ${state.selectedColor === c.name ? 'border-stone-900 scale-110' : 'border-stone-300'}"
-          style="background-color: ${c.hex};"
-          title="${c.name}"
-        ></button>
-      `).join('');
-
-      document.getElementById('qv-sizes').innerHTML = p.sizes.map(sz => `
-        <button
-          type="button"
-          onclick="state.selectedSize='${sz}'; renderQuickViewSelectors();"
-          class="py-2 rounded-xl border text-xs font-medium transition ${state.selectedSize === sz ? 'bg-stone-900 text-stone-50 border-stone-900' : 'bg-white text-stone-700 border-stone-300 hover:border-stone-900'}"
-        >${sz}</button>
-      `).join('');
-
-      document.getElementById('qv-add-btn').onclick = () => {
-        addToCart(p, state.selectedColor, state.selectedSize);
-        closeQuickView();
-      };
-
-      const wlBtn = document.getElementById('qv-wishlist-btn');
-      const isSaved = state.wishlist.includes(p.id);
-      wlBtn.innerHTML = `<i data-lucide="heart" class="w-4 h-4 ${isSaved ? 'fill-stone-900 text-stone-900' : ''}"></i>`;
-      wlBtn.onclick = () => {
-        toggleWishlist(p.id);
-        renderQuickViewSelectors();
-      };
-      if (window.lucide) window.lucide.createIcons();
-    }
-
-    function closeQuickView() {
-      const modal = document.getElementById('quick-view-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function addToCart(product, color, size) {
-      const existing = state.cart.find(item => item.id === product.id && item.color === color && item.size === size);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        state.cart.push({
-          id: product.id,
-          title: product.title,
-          price: product.price,
-          image: product.image,
-          color,
-          size,
-          qty: 1
-        });
-      }
-
-      saveCart();
-      renderCart();
-      openCartDrawer();
-      showToast(`Added ${product.title} (${size}) to bag`);
-
-      window.trackMetaEvent('AddToCart', {
-        content_ids: [product.id],
-        content_name: product.title,
-        content_type: 'product',
-        value: product.price,
-        currency: 'USD'
-      });
-    }
-
-    function updateCartQty(index, delta) {
-      if (!state.cart[index]) return;
-      state.cart[index].qty += delta;
-      if (state.cart[index].qty <= 0) {
-        state.cart.splice(index, 1);
-      }
-      saveCart();
-      renderCart();
-    }
-
-    function saveCart() {
-      localStorage.setItem('atelier_cart', JSON.stringify(state.cart));
-      updateBadges();
-    }
-
-    function updateBadges() {
-      const totalItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
-      const cartBadge = document.getElementById('cart-badge');
-      const wlBadge = document.getElementById('wishlist-badge');
-      if (cartBadge) cartBadge.textContent = String(totalItems);
-      if (wlBadge) wlBadge.textContent = String(state.wishlist.length);
-    }
-
-    function getCartFinancials() {
-      const subtotal = state.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-      const numItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
-      const shipping = subtotal === 0 || subtotal >= 200 ? 0 : 15;
-      const tax = subtotal * 0.08;
-      const total = subtotal + shipping + tax;
-      const contentIds = state.cart.map(item => item.id);
-      return { subtotal, shipping, tax, total, numItems, contentIds };
-    }
-
-    function renderCart() {
-      const container = document.getElementById('cart-items-container');
-      const footer = document.getElementById('cart-footer');
-      const drawerCount = document.getElementById('drawer-count');
-      if (!container) return;
-
-      const fin = getCartFinancials();
-      if (drawerCount) drawerCount.textContent = `${fin.numItems} ${fin.numItems === 1 ? 'item' : 'items'}`;
-
-      // Free shipping progress bar
-      const progressText = document.getElementById('shipping-progress-text');
-      const progressBar = document.getElementById('shipping-progress-bar');
-      if (progressText && progressBar) {
-        if (fin.subtotal >= 200) {
-          progressText.textContent = 'You have unlocked complimentary express shipping!';
-          progressBar.style.width = '100%';
-        } else {
-          const remaining = Math.max(0, 200 - fin.subtotal);
-          progressText.textContent = `Add $${remaining.toFixed(0)} more for complimentary express shipping`;
-          progressBar.style.width = `${Math.min(100, (fin.subtotal / 200) * 100)}%`;
-        }
-      }
-
-      if (state.cart.length === 0) {
-        container.innerHTML = `
-          <div class="text-center py-16">
-            <p class="font-serif text-2xl text-stone-900 mb-2">Your bag is empty</p>
-            <p class="text-xs text-stone-500 mb-6">Explore our seasonal tailoring and knitwear essentials.</p>
-            <button onclick="closeCartDrawer()" class="px-6 py-2.5 rounded-full bg-stone-900 text-stone-50 text-xs uppercase tracking-widest">
-              Browse Catalog
-            </button>
-          </div>
-        `;
-        footer?.classList.add('hidden');
-        return;
-      }
-
-      footer?.classList.remove('hidden');
-      container.innerHTML = state.cart.map((item, idx) => `
-        <div class="flex gap-4 pb-4 border-b border-stone-200/80">
-          <img src="${item.image}" alt="${item.title}" class="w-20 h-24 object-cover rounded-xl bg-stone-200 shrink-0" />
-          <div class="flex-1 flex flex-col justify-between">
-            <div>
-              <div class="flex justify-between gap-2">
-                <h4 class="text-xs font-medium text-stone-900">${item.title}</h4>
-                <span class="text-xs font-semibold text-stone-900">$${(item.price * item.qty).toFixed(0)}</span>
-              </div>
-              <p class="text-[11px] text-stone-500 mt-0.5">${item.color} &bull; Size ${item.size}</p>
-            </div>
-            <div class="flex items-center justify-between mt-2">
-              <div class="inline-flex items-center border border-stone-300 rounded-full bg-white">
-                <button onclick="updateCartQty(${idx}, -1)" class="px-2.5 py-1 text-xs text-stone-600 hover:text-stone-900">&minus;</button>
-                <span class="px-2 text-xs font-medium text-stone-900">${item.qty}</span>
-                <button onclick="updateCartQty(${idx}, 1)" class="px-2.5 py-1 text-xs text-stone-600 hover:text-stone-900">+</button>
-              </div>
-              <button onclick="updateCartQty(${idx}, -${item.qty})" class="text-[11px] text-stone-400 hover:text-stone-800 underline">Remove</button>
-            </div>
-          </div>
-        </div>
-      `).join('');
-
-      document.getElementById('cart-items-subtotal').textContent = `$${fin.subtotal.toFixed(2)}`;
-      document.getElementById('cart-shipping-cost').textContent = fin.shipping === 0 ? 'FREE' : `$${fin.shipping.toFixed(2)}`;
-      document.getElementById('cart-tax-cost').textContent = `$${fin.tax.toFixed(2)}`;
-      document.getElementById('cart-subtotal').textContent = `$${fin.total.toFixed(2)}`;
-    }
-
-    function openCartDrawer() {
-      document.getElementById('cart-drawer')?.classList.remove('hidden');
-    }
-
-    function closeCartDrawer() {
-      document.getElementById('cart-drawer')?.classList.add('hidden');
-    }
-
-    function openCheckoutModal() {
-      const fin = getCartFinancials();
-      window.trackMetaEvent('InitiateCheckout', {
-        content_ids: fin.contentIds,
-        content_type: 'product',
-        num_items: fin.numItems,
-        value: Number(fin.total.toFixed(2)),
-        currency: 'USD'
-      });
-
-      closeCartDrawer();
-      document.getElementById('checkout-form-view').classList.remove('hidden');
-      document.getElementById('checkout-success-view').classList.add('hidden');
-      document.getElementById('checkout-breakdown-display').textContent =
-        `$${fin.subtotal.toFixed(2)} + ${fin.shipping === 0 ? 'Free' : '$' + fin.shipping.toFixed(2)} + $${fin.tax.toFixed(2)}`;
-      document.getElementById('checkout-total-display').textContent = `$${fin.total.toFixed(2)} USD`;
-
-      const modal = document.getElementById('checkout-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeCheckoutModal() {
-      const modal = document.getElementById('checkout-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function submitSimulatedOrder(e) {
-      e.preventDefault();
-      const fin = getCartFinancials();
-      const refCode = `AT-${Math.floor(1000 + Math.random() * 9000)}`;
-
-      window.trackMetaEvent('Purchase', {
-        content_ids: fin.contentIds,
-        content_type: 'product',
-        num_items: fin.numItems,
-        value: Number(fin.total.toFixed(2)),
-        currency: 'USD'
-      });
-
-      document.getElementById('order-ref-number').textContent = `Order Reference #${refCode}`;
-      document.getElementById('checkout-form-view').classList.add('hidden');
-      document.getElementById('checkout-success-view').classList.remove('hidden');
-      if (window.lucide) window.lucide.createIcons();
-    }
-
-    function finishOrderAndReset() {
-      state.cart = [];
-      saveCart();
-      renderCart();
-      closeCheckoutModal();
-      showToast('Order confirmed — thank you for shopping ATELIER');
-    }
-
-    function openPolicyModal(policyKey) {
-      const data = POLICY_CONTENT[policyKey] || POLICY_CONTENT.privacy;
-      document.getElementById('policy-modal-title').textContent = data.title;
-      document.getElementById('policy-modal-body').innerHTML = data.html;
-
-      document.querySelectorAll('.policy-tab-btn').forEach(btn => {
-        const active = btn.getAttribute('data-policy-tab') === policyKey;
-        btn.classList.toggle('bg-stone-900', active);
-        btn.classList.toggle('text-stone-50', active);
-        btn.classList.toggle('bg-stone-100', !active);
-        btn.classList.toggle('text-stone-700', !active);
-      });
-
-      const modal = document.getElementById('policy-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closePolicyModal() {
-      const modal = document.getElementById('policy-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function initCookieBanner() {
-      const savedConsent = localStorage.getItem('atelier_cookie_consent');
-      if (savedConsent) {
-        document.getElementById('cookie-consent-banner')?.classList.add('hidden');
-      }
-    }
-
-    function handleCookieChoice(choice) {
-      localStorage.setItem('atelier_cookie_consent', choice);
-      document.getElementById('cookie-consent-banner')?.classList.add('hidden');
-      showToast(choice === 'all' ? 'All cookie preferences saved' : 'Essential cookies enabled');
-    }
-
-    function reopenCookieBanner() {
-      document.getElementById('cookie-consent-banner')?.classList.remove('hidden');
-    }
-
-    function handleNewsletter(e) {
-      e.preventDefault();
-      e.target.reset();
-      showToast('Welcome to ATELIER Private Archive');
-    }
-
-    let toastTimer;
-    function showToast(message) {
-      const toast = document.getElementById('toast-notification');
-      const msgEl = document.getElementById('toast-message');
-      if (!toast || !msgEl) return;
-
-      msgEl.textContent = message;
-      toast.classList.remove('opacity-0', 'translate-y-4');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add('opacity-0', 'translate-y-4');
-      }, 2800);
-    }
-  </script>
-</body>
-</html>
+        title: "Shipping & Delivery Policy",
+        html: "<p><strong>Processing Time:</strong> Orders dispatch within 1&ndash;2 business days.</p><p><strong>Rates:</strong> Complimentary express shipping on
